@@ -1,4 +1,50 @@
-# Plan de pruebas y reporte de defectos: Swag Labs
+# Test Plan and Bug Reports: Swag Labs
+
+🇬🇧 English · 🇪🇸 [Español](#versión-en-español)
+
+Complete manual QA documentation for the checkout flow of **[Swag Labs](https://www.saucedemo.com)**: user story analysis, test plan, test case design, execution with 5 user profiles and bug reports with evidence.
+
+📄 **[Download the test plan (PDF, in Spanish)](Plan-de-pruebas-Swag-Labs.pdf)**
+
+## What the document contains
+
+1. **Executive summary:** results, metrics and a go/no-go recommendation.
+2. **Test plan:** objective, scope, strategy, environment, entry/exit/suspension criteria, risks and deliverables.
+3. **User story analysis:** 8 acceptance criteria, open questions with assumptions, and a traceability matrix.
+4. **20 test cases:** each with its design technique (equivalence partitioning, boundary values, decision table, state transition), preconditions, data, steps, expected results and automation status.
+5. **Execution results:** test cases × 5 user profiles (62 runs).
+6. **10 bug reports:** steps to reproduce, expected vs. actual result, severity, priority and screenshot.
+7. **Recommendations and next steps.**
+
+## Results
+
+| Runs | Passed | Failed | Blocked | Bugs | Critical |
+|---|---|---|---|---|---|
+| 62 | 45 | 14 | 3 | 10 | 3 |
+
+The critical bugs: the purchase cannot be completed with two different user profiles, and the price charged differs from the price shown in the catalog.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| [`Plan-de-pruebas-Swag-Labs.pdf`](Plan-de-pruebas-Swag-Labs.pdf) | Full document (Spanish) |
+| [`casos-prueba-azure.csv`](casos-prueba-azure.csv) | The 20 test cases with steps, ready to import into **Azure Test Plans** |
+| [`evidencias/`](evidencias) | Screenshots for each profile and each step of the flow |
+| [`data/casos.mjs`](data/casos.mjs) | Single source of criteria, test cases, results and bugs |
+| [`scripts/explorar.mjs`](scripts/explorar.mjs) | Exploratory session script: walks the flow with each profile and saves evidence |
+| [`scripts/generar.mjs`](scripts/generar.mjs) | Generates the PDF and the CSV from the data |
+
+## Related projects
+
+- [qa-portfolio-playwright](https://github.com/ArisRivas/qa-portfolio-playwright): E2E automation of these test cases with Playwright + TypeScript.
+- [qa-portfolio-api](https://github.com/ArisRivas/qa-portfolio-api): API and OpenAPI contract testing.
+
+Made by **Arileidy Gutierrez**, QA Automation Engineer.
+
+---
+
+## Versión en español
 
 Documentación de QA manual completa para el flujo de compra de **[Swag Labs](https://www.saucedemo.com)**: análisis de la historia de usuario, plan de pruebas, diseño de casos, ejecución con 5 perfiles de usuario y reporte de defectos con evidencias.
 
