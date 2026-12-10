@@ -1,0 +1,17 @@
+{
+  "name": "qa-portfolio-test-plan",
+  "version": "1.0.0",
+  "description": "Plan de pruebas, casos, ejecución y reporte de defectos para Swag Labs",
+  "scripts": {
+    "explorar": "node scripts/explorar.mjs",
+    "generar": "node scripts/generar.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  },
+  "private": true,
+  "type": "module"
+}
